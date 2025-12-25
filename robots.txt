@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thornand-balloons.com/sitemap.xml
